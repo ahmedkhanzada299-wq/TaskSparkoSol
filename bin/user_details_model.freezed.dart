@@ -21,12 +21,10 @@ UserDetails _$UserDetailsFromJson(Map<String, dynamic> json) {
 
 /// @nodoc
 mixin _$UserDetails {
-  int get id => throw _privateConstructorUsedError;
-  String get fName => throw _privateConstructorUsedError;
-  String get lName => throw _privateConstructorUsedError;
-  int get age => throw _privateConstructorUsedError;
-  String get nationality => throw _privateConstructorUsedError;
-  String get birthYear => throw _privateConstructorUsedError;
+  String? get id => throw _privateConstructorUsedError;
+  String? get name => throw _privateConstructorUsedError;
+  String? get createdAt => throw _privateConstructorUsedError;
+  UserData? get data => throw _privateConstructorUsedError;
 
   /// Serializes this UserDetails to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
@@ -45,14 +43,9 @@ abstract class $UserDetailsCopyWith<$Res> {
     $Res Function(UserDetails) then,
   ) = _$UserDetailsCopyWithImpl<$Res, UserDetails>;
   @useResult
-  $Res call({
-    int id,
-    String fName,
-    String lName,
-    int age,
-    String nationality,
-    String birthYear,
-  });
+  $Res call({String? id, String? name, String? createdAt, UserData? data});
+
+  $UserDataCopyWith<$Res>? get data;
 }
 
 /// @nodoc
@@ -66,6 +59,239 @@ class _$UserDetailsCopyWithImpl<$Res, $Val extends UserDetails>
   final $Res Function($Val) _then;
 
   /// Create a copy of UserDetails
+  /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? id = freezed,
+    Object? name = freezed,
+    Object? createdAt = freezed,
+    Object? data = freezed,
+  }) {
+    return _then(
+      _value.copyWith(
+            id: freezed == id
+                ? _value.id
+                : id // ignore: cast_nullable_to_non_nullable
+                      as String?,
+            name: freezed == name
+                ? _value.name
+                : name // ignore: cast_nullable_to_non_nullable
+                      as String?,
+            createdAt: freezed == createdAt
+                ? _value.createdAt
+                : createdAt // ignore: cast_nullable_to_non_nullable
+                      as String?,
+            data: freezed == data
+                ? _value.data
+                : data // ignore: cast_nullable_to_non_nullable
+                      as UserData?,
+          )
+          as $Val,
+    );
+  }
+
+  /// Create a copy of UserDetails
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @pragma('vm:prefer-inline')
+  $UserDataCopyWith<$Res>? get data {
+    if (_value.data == null) {
+      return null;
+    }
+
+    return $UserDataCopyWith<$Res>(_value.data!, (value) {
+      return _then(_value.copyWith(data: value) as $Val);
+    });
+  }
+}
+
+/// @nodoc
+abstract class _$$UserDetailsImplCopyWith<$Res>
+    implements $UserDetailsCopyWith<$Res> {
+  factory _$$UserDetailsImplCopyWith(
+    _$UserDetailsImpl value,
+    $Res Function(_$UserDetailsImpl) then,
+  ) = __$$UserDetailsImplCopyWithImpl<$Res>;
+  @override
+  @useResult
+  $Res call({String? id, String? name, String? createdAt, UserData? data});
+
+  @override
+  $UserDataCopyWith<$Res>? get data;
+}
+
+/// @nodoc
+class __$$UserDetailsImplCopyWithImpl<$Res>
+    extends _$UserDetailsCopyWithImpl<$Res, _$UserDetailsImpl>
+    implements _$$UserDetailsImplCopyWith<$Res> {
+  __$$UserDetailsImplCopyWithImpl(
+    _$UserDetailsImpl _value,
+    $Res Function(_$UserDetailsImpl) _then,
+  ) : super(_value, _then);
+
+  /// Create a copy of UserDetails
+  /// with the given fields replaced by the non-null parameter values.
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? id = freezed,
+    Object? name = freezed,
+    Object? createdAt = freezed,
+    Object? data = freezed,
+  }) {
+    return _then(
+      _$UserDetailsImpl(
+        id: freezed == id
+            ? _value.id
+            : id // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        name: freezed == name
+            ? _value.name
+            : name // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        createdAt: freezed == createdAt
+            ? _value.createdAt
+            : createdAt // ignore: cast_nullable_to_non_nullable
+                  as String?,
+        data: freezed == data
+            ? _value.data
+            : data // ignore: cast_nullable_to_non_nullable
+                  as UserData?,
+      ),
+    );
+  }
+}
+
+/// @nodoc
+@JsonSerializable()
+class _$UserDetailsImpl implements _UserDetails {
+  const _$UserDetailsImpl({this.id, this.name, this.createdAt, this.data});
+
+  factory _$UserDetailsImpl.fromJson(Map<String, dynamic> json) =>
+      _$$UserDetailsImplFromJson(json);
+
+  @override
+  final String? id;
+  @override
+  final String? name;
+  @override
+  final String? createdAt;
+  @override
+  final UserData? data;
+
+  @override
+  String toString() {
+    return 'UserDetails(id: $id, name: $name, createdAt: $createdAt, data: $data)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$UserDetailsImpl &&
+            (identical(other.id, id) || other.id == id) &&
+            (identical(other.name, name) || other.name == name) &&
+            (identical(other.createdAt, createdAt) ||
+                other.createdAt == createdAt) &&
+            (identical(other.data, data) || other.data == data));
+  }
+
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  int get hashCode => Object.hash(runtimeType, id, name, createdAt, data);
+
+  /// Create a copy of UserDetails
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$UserDetailsImplCopyWith<_$UserDetailsImpl> get copyWith =>
+      __$$UserDetailsImplCopyWithImpl<_$UserDetailsImpl>(this, _$identity);
+
+  @override
+  Map<String, dynamic> toJson() {
+    return _$$UserDetailsImplToJson(this);
+  }
+}
+
+abstract class _UserDetails implements UserDetails {
+  const factory _UserDetails({
+    final String? id,
+    final String? name,
+    final String? createdAt,
+    final UserData? data,
+  }) = _$UserDetailsImpl;
+
+  factory _UserDetails.fromJson(Map<String, dynamic> json) =
+      _$UserDetailsImpl.fromJson;
+
+  @override
+  String? get id;
+  @override
+  String? get name;
+  @override
+  String? get createdAt;
+  @override
+  UserData? get data;
+
+  /// Create a copy of UserDetails
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  _$$UserDetailsImplCopyWith<_$UserDetailsImpl> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
+UserData _$UserDataFromJson(Map<String, dynamic> json) {
+  return _UserData.fromJson(json);
+}
+
+/// @nodoc
+mixin _$UserData {
+  int get id => throw _privateConstructorUsedError;
+  String get fName => throw _privateConstructorUsedError;
+  String get lName => throw _privateConstructorUsedError;
+  int get age => throw _privateConstructorUsedError;
+  String get nationality => throw _privateConstructorUsedError;
+  String get birthYear => throw _privateConstructorUsedError;
+
+  /// Serializes this UserData to a JSON map.
+  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+
+  /// Create a copy of UserData
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
+  $UserDataCopyWith<UserData> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class $UserDataCopyWith<$Res> {
+  factory $UserDataCopyWith(UserData value, $Res Function(UserData) then) =
+      _$UserDataCopyWithImpl<$Res, UserData>;
+  @useResult
+  $Res call({
+    int id,
+    String fName,
+    String lName,
+    int age,
+    String nationality,
+    String birthYear,
+  });
+}
+
+/// @nodoc
+class _$UserDataCopyWithImpl<$Res, $Val extends UserData>
+    implements $UserDataCopyWith<$Res> {
+  _$UserDataCopyWithImpl(this._value, this._then);
+
+  // ignore: unused_field
+  final $Val _value;
+  // ignore: unused_field
+  final $Res Function($Val) _then;
+
+  /// Create a copy of UserData
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
@@ -110,12 +336,12 @@ class _$UserDetailsCopyWithImpl<$Res, $Val extends UserDetails>
 }
 
 /// @nodoc
-abstract class _$$UserDetailsImplCopyWith<$Res>
-    implements $UserDetailsCopyWith<$Res> {
-  factory _$$UserDetailsImplCopyWith(
-    _$UserDetailsImpl value,
-    $Res Function(_$UserDetailsImpl) then,
-  ) = __$$UserDetailsImplCopyWithImpl<$Res>;
+abstract class _$$UserDataImplCopyWith<$Res>
+    implements $UserDataCopyWith<$Res> {
+  factory _$$UserDataImplCopyWith(
+    _$UserDataImpl value,
+    $Res Function(_$UserDataImpl) then,
+  ) = __$$UserDataImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({
@@ -129,15 +355,15 @@ abstract class _$$UserDetailsImplCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$UserDetailsImplCopyWithImpl<$Res>
-    extends _$UserDetailsCopyWithImpl<$Res, _$UserDetailsImpl>
-    implements _$$UserDetailsImplCopyWith<$Res> {
-  __$$UserDetailsImplCopyWithImpl(
-    _$UserDetailsImpl _value,
-    $Res Function(_$UserDetailsImpl) _then,
+class __$$UserDataImplCopyWithImpl<$Res>
+    extends _$UserDataCopyWithImpl<$Res, _$UserDataImpl>
+    implements _$$UserDataImplCopyWith<$Res> {
+  __$$UserDataImplCopyWithImpl(
+    _$UserDataImpl _value,
+    $Res Function(_$UserDataImpl) _then,
   ) : super(_value, _then);
 
-  /// Create a copy of UserDetails
+  /// Create a copy of UserData
   /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
@@ -150,7 +376,7 @@ class __$$UserDetailsImplCopyWithImpl<$Res>
     Object? birthYear = null,
   }) {
     return _then(
-      _$UserDetailsImpl(
+      _$UserDataImpl(
         id: null == id
             ? _value.id
             : id // ignore: cast_nullable_to_non_nullable
@@ -182,8 +408,8 @@ class __$$UserDetailsImplCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$UserDetailsImpl implements _UserDetails {
-  const _$UserDetailsImpl({
+class _$UserDataImpl implements _UserData {
+  const _$UserDataImpl({
     required this.id,
     required this.fName,
     required this.lName,
@@ -192,8 +418,8 @@ class _$UserDetailsImpl implements _UserDetails {
     required this.birthYear,
   });
 
-  factory _$UserDetailsImpl.fromJson(Map<String, dynamic> json) =>
-      _$$UserDetailsImplFromJson(json);
+  factory _$UserDataImpl.fromJson(Map<String, dynamic> json) =>
+      _$$UserDataImplFromJson(json);
 
   @override
   final int id;
@@ -210,14 +436,14 @@ class _$UserDetailsImpl implements _UserDetails {
 
   @override
   String toString() {
-    return 'UserDetails(id: $id, fName: $fName, lName: $lName, age: $age, nationality: $nationality, birthYear: $birthYear)';
+    return 'UserData(id: $id, fName: $fName, lName: $lName, age: $age, nationality: $nationality, birthYear: $birthYear)';
   }
 
   @override
   bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$UserDetailsImpl &&
+            other is _$UserDataImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.fName, fName) || other.fName == fName) &&
             (identical(other.lName, lName) || other.lName == lName) &&
@@ -233,32 +459,32 @@ class _$UserDetailsImpl implements _UserDetails {
   int get hashCode =>
       Object.hash(runtimeType, id, fName, lName, age, nationality, birthYear);
 
-  /// Create a copy of UserDetails
+  /// Create a copy of UserData
   /// with the given fields replaced by the non-null parameter values.
   @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
-  _$$UserDetailsImplCopyWith<_$UserDetailsImpl> get copyWith =>
-      __$$UserDetailsImplCopyWithImpl<_$UserDetailsImpl>(this, _$identity);
+  _$$UserDataImplCopyWith<_$UserDataImpl> get copyWith =>
+      __$$UserDataImplCopyWithImpl<_$UserDataImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$UserDetailsImplToJson(this);
+    return _$$UserDataImplToJson(this);
   }
 }
 
-abstract class _UserDetails implements UserDetails {
-  const factory _UserDetails({
+abstract class _UserData implements UserData {
+  const factory _UserData({
     required final int id,
     required final String fName,
     required final String lName,
     required final int age,
     required final String nationality,
     required final String birthYear,
-  }) = _$UserDetailsImpl;
+  }) = _$UserDataImpl;
 
-  factory _UserDetails.fromJson(Map<String, dynamic> json) =
-      _$UserDetailsImpl.fromJson;
+  factory _UserData.fromJson(Map<String, dynamic> json) =
+      _$UserDataImpl.fromJson;
 
   @override
   int get id;
@@ -273,10 +499,10 @@ abstract class _UserDetails implements UserDetails {
   @override
   String get birthYear;
 
-  /// Create a copy of UserDetails
+  /// Create a copy of UserData
   /// with the given fields replaced by the non-null parameter values.
   @override
   @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$UserDetailsImplCopyWith<_$UserDetailsImpl> get copyWith =>
+  _$$UserDataImplCopyWith<_$UserDataImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
