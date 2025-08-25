@@ -26,12 +26,12 @@ Map<String, dynamic> _$$UserDetailsImplToJson(_$UserDetailsImpl instance) =>
 
 _$UserDataImpl _$$UserDataImplFromJson(Map<String, dynamic> json) =>
     _$UserDataImpl(
-      id: (json['id'] as num).toInt(),
-      fName: json['fName'] as String,
-      lName: json['lName'] as String,
-      age: (json['age'] as num).toInt(),
-      nationality: json['nationality'] as String,
-      birthYear: json['birthYear'] as String,
+      id: (json['id'] as num?)?.toInt(),
+      fName: json['fName'] as String?,
+      lName: json['lName'] as String?,
+      age: (json['age'] as num?)?.toInt(),
+      nationality: json['nationality'] as String?,
+      birthYear: json['birthYear'] as String?,
     );
 
 Map<String, dynamic> _$$UserDataImplToJson(_$UserDataImpl instance) =>

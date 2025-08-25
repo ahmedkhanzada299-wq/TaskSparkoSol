@@ -19,12 +19,12 @@ class UserDetails with _$UserDetails {
 @freezed
 class UserData with _$UserData {
   const factory UserData({
-    required int id,
-    required String fName,
-    required String lName,
-    required int age,
-    required String nationality,
-    required String birthYear,
+    int? id,
+    String? fName,
+    String? lName,
+    int? age,
+    String? nationality,
+    String? birthYear,
   }) = _UserData;
 
   factory UserData.fromJson(Map<String, dynamic> json) =>

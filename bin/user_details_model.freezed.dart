@@ -249,12 +249,12 @@ UserData _$UserDataFromJson(Map<String, dynamic> json) {
 
 /// @nodoc
 mixin _$UserData {
-  int get id => throw _privateConstructorUsedError;
-  String get fName => throw _privateConstructorUsedError;
-  String get lName => throw _privateConstructorUsedError;
-  int get age => throw _privateConstructorUsedError;
-  String get nationality => throw _privateConstructorUsedError;
-  String get birthYear => throw _privateConstructorUsedError;
+  int? get id => throw _privateConstructorUsedError;
+  String? get fName => throw _privateConstructorUsedError;
+  String? get lName => throw _privateConstructorUsedError;
+  int? get age => throw _privateConstructorUsedError;
+  String? get nationality => throw _privateConstructorUsedError;
+  String? get birthYear => throw _privateConstructorUsedError;
 
   /// Serializes this UserData to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
@@ -272,12 +272,12 @@ abstract class $UserDataCopyWith<$Res> {
       _$UserDataCopyWithImpl<$Res, UserData>;
   @useResult
   $Res call({
-    int id,
-    String fName,
-    String lName,
-    int age,
-    String nationality,
-    String birthYear,
+    int? id,
+    String? fName,
+    String? lName,
+    int? age,
+    String? nationality,
+    String? birthYear,
   });
 }
 
@@ -296,39 +296,39 @@ class _$UserDataCopyWithImpl<$Res, $Val extends UserData>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? id = null,
-    Object? fName = null,
-    Object? lName = null,
-    Object? age = null,
-    Object? nationality = null,
-    Object? birthYear = null,
+    Object? id = freezed,
+    Object? fName = freezed,
+    Object? lName = freezed,
+    Object? age = freezed,
+    Object? nationality = freezed,
+    Object? birthYear = freezed,
   }) {
     return _then(
       _value.copyWith(
-            id: null == id
+            id: freezed == id
                 ? _value.id
                 : id // ignore: cast_nullable_to_non_nullable
-                      as int,
-            fName: null == fName
+                      as int?,
+            fName: freezed == fName
                 ? _value.fName
                 : fName // ignore: cast_nullable_to_non_nullable
-                      as String,
-            lName: null == lName
+                      as String?,
+            lName: freezed == lName
                 ? _value.lName
                 : lName // ignore: cast_nullable_to_non_nullable
-                      as String,
-            age: null == age
+                      as String?,
+            age: freezed == age
                 ? _value.age
                 : age // ignore: cast_nullable_to_non_nullable
-                      as int,
-            nationality: null == nationality
+                      as int?,
+            nationality: freezed == nationality
                 ? _value.nationality
                 : nationality // ignore: cast_nullable_to_non_nullable
-                      as String,
-            birthYear: null == birthYear
+                      as String?,
+            birthYear: freezed == birthYear
                 ? _value.birthYear
                 : birthYear // ignore: cast_nullable_to_non_nullable
-                      as String,
+                      as String?,
           )
           as $Val,
     );
@@ -345,12 +345,12 @@ abstract class _$$UserDataImplCopyWith<$Res>
   @override
   @useResult
   $Res call({
-    int id,
-    String fName,
-    String lName,
-    int age,
-    String nationality,
-    String birthYear,
+    int? id,
+    String? fName,
+    String? lName,
+    int? age,
+    String? nationality,
+    String? birthYear,
   });
 }
 
@@ -368,39 +368,39 @@ class __$$UserDataImplCopyWithImpl<$Res>
   @pragma('vm:prefer-inline')
   @override
   $Res call({
-    Object? id = null,
-    Object? fName = null,
-    Object? lName = null,
-    Object? age = null,
-    Object? nationality = null,
-    Object? birthYear = null,
+    Object? id = freezed,
+    Object? fName = freezed,
+    Object? lName = freezed,
+    Object? age = freezed,
+    Object? nationality = freezed,
+    Object? birthYear = freezed,
   }) {
     return _then(
       _$UserDataImpl(
-        id: null == id
+        id: freezed == id
             ? _value.id
             : id // ignore: cast_nullable_to_non_nullable
-                  as int,
-        fName: null == fName
+                  as int?,
+        fName: freezed == fName
             ? _value.fName
             : fName // ignore: cast_nullable_to_non_nullable
-                  as String,
-        lName: null == lName
+                  as String?,
+        lName: freezed == lName
             ? _value.lName
             : lName // ignore: cast_nullable_to_non_nullable
-                  as String,
-        age: null == age
+                  as String?,
+        age: freezed == age
             ? _value.age
             : age // ignore: cast_nullable_to_non_nullable
-                  as int,
-        nationality: null == nationality
+                  as int?,
+        nationality: freezed == nationality
             ? _value.nationality
             : nationality // ignore: cast_nullable_to_non_nullable
-                  as String,
-        birthYear: null == birthYear
+                  as String?,
+        birthYear: freezed == birthYear
             ? _value.birthYear
             : birthYear // ignore: cast_nullable_to_non_nullable
-                  as String,
+                  as String?,
       ),
     );
   }
@@ -410,29 +410,29 @@ class __$$UserDataImplCopyWithImpl<$Res>
 @JsonSerializable()
 class _$UserDataImpl implements _UserData {
   const _$UserDataImpl({
-    required this.id,
-    required this.fName,
-    required this.lName,
-    required this.age,
-    required this.nationality,
-    required this.birthYear,
+    this.id,
+    this.fName,
+    this.lName,
+    this.age,
+    this.nationality,
+    this.birthYear,
   });
 
   factory _$UserDataImpl.fromJson(Map<String, dynamic> json) =>
       _$$UserDataImplFromJson(json);
 
   @override
-  final int id;
+  final int? id;
   @override
-  final String fName;
+  final String? fName;
   @override
-  final String lName;
+  final String? lName;
   @override
-  final int age;
+  final int? age;
   @override
-  final String nationality;
+  final String? nationality;
   @override
-  final String birthYear;
+  final String? birthYear;
 
   @override
   String toString() {
@@ -475,29 +475,29 @@ class _$UserDataImpl implements _UserData {
 
 abstract class _UserData implements UserData {
   const factory _UserData({
-    required final int id,
-    required final String fName,
-    required final String lName,
-    required final int age,
-    required final String nationality,
-    required final String birthYear,
+    final int? id,
+    final String? fName,
+    final String? lName,
+    final int? age,
+    final String? nationality,
+    final String? birthYear,
   }) = _$UserDataImpl;
 
   factory _UserData.fromJson(Map<String, dynamic> json) =
       _$UserDataImpl.fromJson;
 
   @override
-  int get id;
+  int? get id;
   @override
-  String get fName;
+  String? get fName;
   @override
-  String get lName;
+  String? get lName;
   @override
-  int get age;
+  int? get age;
   @override
-  String get nationality;
+  String? get nationality;
   @override
-  String get birthYear;
+  String? get birthYear;
 
   /// Create a copy of UserData
   /// with the given fields replaced by the non-null parameter values.
