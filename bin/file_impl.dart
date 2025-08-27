@@ -10,14 +10,12 @@ class UserFileService implements IService<UserDetails> {
   Future<List<UserDetails>> _readUsers() async {
     final file = File(filePath);
 
-    // Create the file if it does not exist
     if (!await file.exists()) {
       await file.writeAsString(jsonEncode([]));
     }
 
     final content = await file.readAsString();
 
-    // If file is empty or only spaces, return an empty list
     if (content.trim().isEmpty) {
       return [];
     }
@@ -31,14 +29,14 @@ class UserFileService implements IService<UserDetails> {
     }
   }
 
-  /// Helper: Write all users
+  /// Helper
   Future<void> _writeUsers(List<UserDetails> users) async {
     final file = File(filePath);
     final jsonData = users.map((u) => u.toJson()).toList();
     await file.writeAsString(jsonEncode(jsonData));
   }
 
-  /// CREATE
+  /// Create
   @override
   Future<void> create(UserDetails item) async {
     final users = await _readUsers();
@@ -49,7 +47,7 @@ class UserFileService implements IService<UserDetails> {
     await _writeUsers(users);
   }
 
-  /// DELETE ONE
+  /// Delete one
   @override
   Future<void> delete(String id) async {
     final users = await _readUsers();
@@ -57,19 +55,19 @@ class UserFileService implements IService<UserDetails> {
     await _writeUsers(users);
   }
 
-  /// DELETE ALL
+  /// Delete all
   @override
   Future<void> deleteAll() async {
     await _writeUsers([]);
   }
 
-  /// FIND ALL
+  /// Find all
   @override
   Future<List<UserDetails>> findAll() async {
     return await _readUsers();
   }
 
-  /// FIND BY ID
+  /// Find by id
   @override
   Future<UserDetails?> findByID(String id) async {
     final users = await _readUsers();
@@ -80,7 +78,7 @@ class UserFileService implements IService<UserDetails> {
     }
   }
 
-  /// UPDATE
+  /// update
   @override
   Future<void> update(String id, UserDetails updatedItem) async {
     final users = await _readUsers();
