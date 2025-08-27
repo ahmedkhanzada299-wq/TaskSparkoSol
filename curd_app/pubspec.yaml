@@ -8,10 +8,16 @@ environment:
 
 # Add regular dependencies here.
 dependencies:
-  path: ^1.9.0
+  path: ^1.9.1
   http: ^1.5.0
   freezed_annotation: ^2.4.1
   json_annotation: ^4.9.0
+  drift: ^2.28.1
+  uuid: ^4.5.1
+  drift_flutter: ^0.2.5
+  sqlite3: ^2.9.0
+  typed_data: ^1.4.0
+  buffer: ^1.2.3
 
 
 
@@ -19,7 +25,9 @@ dev_dependencies:
   build_runner: ^2.4.9
   lints: ^6.0.0
   test: ^1.25.6
-  json_serializable: ^6.9.0
   freezed: ^2.4.7
+  json_serializable: ^6.9.5
+  drift_dev: ^2.28.0
+
 
 
