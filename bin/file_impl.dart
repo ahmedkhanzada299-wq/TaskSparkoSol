@@ -1,6 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
-import 'user_details_interface.dart';
+import '../bin/user_details_interface.dart';
 import 'user_details_model.dart';
 
 class UserFileService implements IService<UserDetails> {

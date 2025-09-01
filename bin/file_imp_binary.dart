@@ -1,7 +1,7 @@
 import 'dart:io';
 import 'dart:typed_data';
 import 'user_details_model.dart';
-import 'user_details_interface.dart';
+import '../bin/user_details_interface.dart';
 
 class UserBinaryBitService implements IService<UserDetails> {
   final String filePath =

@@ -1,5 +1,5 @@
-import 'user_details_interface.dart';
-import 'user_details_model.dart';
+import '../bin/user_details_interface.dart';
+import '../bin/user_details_model.dart';
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 

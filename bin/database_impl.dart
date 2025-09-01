@@ -1,7 +1,7 @@
-import 'user_details_interface.dart';
 import 'user_details_model.dart';
 import 'package:drift/drift.dart';
 import 'app_database.dart';
+import 'user_details_interface.dart';
 
 class UserDatabaseService implements IService<UserDetails> {
   final AppDatabase _database;
